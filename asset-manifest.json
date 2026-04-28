@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/insight-ai/static/css/main.999da971.css",
+    "main.js": "/insight-ai/static/js/main.5253ded8.js",
+    "static/js/453.7f9317cf.chunk.js": "/insight-ai/static/js/453.7f9317cf.chunk.js",
+    "index.html": "/insight-ai/index.html",
+    "main.999da971.css.map": "/insight-ai/static/css/main.999da971.css.map",
+    "main.5253ded8.js.map": "/insight-ai/static/js/main.5253ded8.js.map",
+    "453.7f9317cf.chunk.js.map": "/insight-ai/static/js/453.7f9317cf.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.999da971.css",
+    "static/js/main.5253ded8.js"
+  ]
+}
