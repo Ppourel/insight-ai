@@ -1,6 +1,6 @@
 # 🚀 InsightAI — YouTube Sentiment Analyzer
 
-> Turn raw YouTube comments into **powerful insights using AI** 🤖
+🔗 Live Demo: https://ppourel.github.io/insight-ai/
 
 ---
 
